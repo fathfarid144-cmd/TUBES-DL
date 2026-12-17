@@ -75,6 +75,8 @@ Tim menggunakan SetFit dengan `all-mpnet-base-v2`, 8.544 contoh latih, dan 2.210
 
 Rasio dihitung dari akurasi tanpa pembulatan di [CSV hasil evaluasi](eksperimen/Hasil%20Running/) dibagi 59,80%, lalu dikalikan 100.
 
+LINK YOUTUBE :  https://youtu.be/N1g_PhnFy9c?si=Et4mxAqxuT_doPJS
+
 **Interpretasi.** Exp 3 mengklasifikasikan 1.258 dari 2.210 contoh uji dengan benar, tujuh lebih banyak daripada baseline. Selisihnya 0,32 poin persentase. Pengujian dengan satu seed belum cukup untuk memastikan bahwa kenaikan ini konsisten.
 
 **Batas perbandingan.** Tim memakai sekitar 26,7 kali jumlah contoh latih SetFit 64 per kelas dan backbone yang berbeda. Paper melaporkan rata-rata dan simpangan baku dari 10 split. Selisih 5,02 poin tidak dapat dikaitkan dengan perubahan batch size saja. Baris FINETUNE memakai data penuh dengan metode berbeda. Tabel 2 tidak melaporkan hasil SetFit-MPNet dengan data penuh, sehingga rasio 95,19% hanya memberi konteks dan belum membuktikan pencapaian ambang reproduksi SetFit.
